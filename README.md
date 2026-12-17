@@ -1,4 +1,9 @@
 # US Compliance Schema Auditor & MCP Server (`flyinghippo/us-compliance-validator-mcp`)
+
+[![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/us-compliance-validator-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/us-compliance-validator-mcp)
+
+> 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/us-compliance-validator-mcp](https://glama.ai/mcp/servers/xiaomo945/us-compliance-validator-mcp).
+
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xiaomo945-us-compliance-validator-mcp-aaa46ec7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xiaomo945-us-compliance-validator-mcp-aaa46ec7)
 
 
