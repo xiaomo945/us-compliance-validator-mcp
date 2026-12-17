@@ -1,4 +1,6 @@
 # US Compliance Schema Auditor & MCP Server (`flyinghippo/us-compliance-validator-mcp`)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xiaomo945-us-compliance-validator-mcp-aaa46ec7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xiaomo945-us-compliance-validator-mcp-aaa46ec7)
+
 
 Zero-PII **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for AI agents, fleet compliance workflows, EHS engineers, and payroll software developers.
 
