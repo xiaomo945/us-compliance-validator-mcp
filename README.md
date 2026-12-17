@@ -2,6 +2,10 @@
 
 Zero-PII **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for AI agents, fleet compliance workflows, EHS engineers, and payroll software developers.
 
+- **Run Hosted on Apify Store (Pay-Per-Event)**: [flyinghippo/us-compliance-validator-mcp](https://apify.com/flyinghippo/us-compliance-validator-mcp)
+- **Free Zero-Upload Browser Tools**: [IFTA Fuel Tax Auditor](https://tryouraitools.com/tools/ifta-fuel-tax-auditor/) · [W-2 EFW2 Payroll Converter](https://tryouraitools.com/tools/w2-efw2-payroll-converter/) · [1099-K Payout Reconciler](https://tryouraitools.com/tools/1099k-payout-reconciler/)
+- **Offline Compliance Vaults (One-Time License)**: [2027 US Fleet DOT + IFTA Vault ($79)](https://9062378722276.gumroad.com/l/2027-us-fleet-dot-ifta-audit-vault) · [2027 US Tax Season W-2 EFW2 + 1099-K Pack ($79)](https://9062378722276.gumroad.com/l/2027-us-tax-season-w2-efw2-1099k-pack)
+
 ## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
 
 ```json
