@@ -1,0 +1,26 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor run or MCP session startup",
+      "eventDescription": "Charged once per Actor execution or MCP server initialization.",
+      "eventPriceUsd": 0.0005
+    },
+    "ifta-58-calc": {
+      "eventTitle": "IFTA 58-Jurisdiction Tax & MPG Audit",
+      "eventDescription": "Computes de-identified 58-jurisdiction IFTA diesel tax, KY/VA surcharges, Oregon MPG denominator retention, and Sec. P530 <4.00 MPG risk.",
+      "eventPriceUsd": 0.005
+    },
+    "osha-ita-check": {
+      "eventTitle": "OSHA 29 CFR 1904 TRIR/DART & ITA Schema Check",
+      "eventDescription": "Validates de-identified injury rows, 180-day Col. K+L cap, TRIR/DART/LTIR math, 30-col ITA schema, and Appendix A/B filing tier.",
+      "eventPriceUsd": 0.005
+    },
+    "efw2-layout-lint": {
+      "eventTitle": "SSA EFW2 512-Byte Positional Lint (Zero-PII)",
+      "eventDescription": "Audits placeholder/de-identified SSA EFW2 512-byte records, ASCII boundaries, and 2026/2027 FICA OASDI caps while rejecting real SSNs.",
+      "eventPriceUsd": 0.008
+    }
+  }
+}

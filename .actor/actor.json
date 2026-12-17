@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "name": "us-compliance-schema-mcp-actor",
+  "title": "US Compliance Schema Auditor & MCP Server (IFTA 58, OSHA ITA, SSA EFW2)",
+  "description": "Zero-PII Pay-Per-Event & MCP-ready B2B microservice for 58-jurisdiction North America IFTA diesel tax calculations, OSHA 29 CFR 1904 TRIR/DART & 30-column ITA schema checks, and SSA EFW2 512-byte positional layout linting with active SSN rejection.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "payPerEvent": "./pay_per_event.json",
+  "mcpReady": true,
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 180
+  },
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "Compliance Audit Results",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["mode", "ok", "verdict", "summary", "issues"]
+          }
+        }
+      }
+    }
+  }
+}

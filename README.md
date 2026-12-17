@@ -1,0 +1,32 @@
+# US Compliance Schema Auditor & MCP Server (`us-compliance-schema-mcp-actor`)
+
+Zero-PII **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for AI agents, fleet compliance workflows, EHS engineers, and payroll software developers.
+
+## Supported MCP Tools & PPE Pricing
+
+| Event / MCP Tool | Price (USD) | Deterministic Function |
+|---|---|---|
+| `actor-start` | `$0.0005` | Actor startup / MCP initialization |
+| `ifta-58-calc` | `$0.005` | 58-jurisdiction (48 US states + 10 Canadian provinces) IFTA diesel tax math, KY/VA surcharges, Oregon MPG denominator preservation, and IFTA Sec. P530 `<4.00 MPG` audit alert |
+| `osha-ita-check` | `$0.005` | 29 CFR 1904 TRIR/DART/LTIR rate math, 180-day `Col. K + Col. L` cap enforcement, 30-column ITA CSV header validation, and Subpart E Appendix A/B filing tier determination |
+| `efw2-layout-lint` | `$0.008` | De-identified SSA EFW2 512-byte fixed-width layout lint (`RA/RE/RW/RO/RS/RT/RU/RV/RF`), ASCII check, and 2026/2027 FICA OASDI ceiling audit |
+
+## Zero-PII & Active SSN Rejection Guard
+
+This cloud Actor processes **de-identified structural payloads only**. If `efw2-layout-lint` detects any suspected real 9-digit Social Security Number (outside standard placeholder patterns such as `000000000` or `666xxxxxx`), the endpoint actively returns `REJECTED_PII_DETECTED` and directs users to run payroll conversion locally in the browser.
+
+## Free Browser-Local Companion Tools & Offline Enterprise Kits
+
+For sensitive employee SSNs, raw medical narratives, or full spreadsheets, run everything 100% locally in your browser (zero server upload) or grab an offline desktop kit:
+
+- IFTA 58-Jurisdiction Auditor: https://tryouraitools.com/tools/ifta-fuel-tax-auditor/
+- OSHA 300/ITA PII Scrubber & TRIR Calculator: https://tryouraitools.com/tools/osha-300-ita-scrubber/
+- W-2 to SSA EFW2 512-Byte Local Converter: https://tryouraitools.com/tools/w2-efw2-payroll-converter/
+- All Compliance Guides: https://tryouraitools.com/guides/
+- Offline Excel + Python CLI + Desktop Audit Suites ($49–$149 One-Time): https://tryouraitools.com/kit/
+
+## Local Verification
+
+```bash
+npm test
+```

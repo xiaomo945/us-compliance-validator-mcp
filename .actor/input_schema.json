@@ -1,0 +1,29 @@
+{
+  "title": "US Compliance Schema & MCP Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Audit Mode",
+      "type": "string",
+      "description": "Select deterministic compliance tool to execute in batch Actor mode (or run standby MCP mode).",
+      "enum": ["ifta-58-calc", "osha-ita-check", "efw2-layout-lint", "batch_all"],
+      "default": "ifta-58-calc"
+    },
+    "iftaPayload": {
+      "title": "De-Identified IFTA Jurisdiction Legs",
+      "type": "object",
+      "description": "Object with optional fleetAvgMpg and legs array: [{ code, miles, taxPaidGallons }]. Do NOT pass driver names or plates."
+    },
+    "oshaPayload": {
+      "title": "De-Identified OSHA 300/ITA Summary Payload",
+      "type": "object",
+      "description": "Object with naicsCode, annualAvgEmployees, totalHoursWorked, optional headers[], and de-identified incidents[]."
+    },
+    "efw2Payload": {
+      "title": "De-Identified SSA EFW2 Lines Payload",
+      "type": "object",
+      "description": "Object with taxYear ('2026' or '2027') and placeholder 512-byte lines[]. Any real 9-digit SSN triggers immediate rejection."
+    }
+  }
+}
