@@ -1,6 +1,19 @@
-# US Compliance Schema Auditor & MCP Server (`us-compliance-schema-mcp-actor`)
+# US Compliance Schema Auditor & MCP Server (`flyinghippo/us-compliance-validator-mcp`)
 
 Zero-PII **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for AI agents, fleet compliance workflows, EHS engineers, and payroll software developers.
+
+## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "us-compliance-validator-mcp": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.apify.com/?actors=flyinghippo/us-compliance-validator-mcp"]
+    }
+  }
+}
+```
 
 ## Supported MCP Tools & PPE Pricing
 
