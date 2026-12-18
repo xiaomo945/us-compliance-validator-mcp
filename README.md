@@ -11,7 +11,7 @@ Zero-PII **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** 
 
 - ⚡ **3-Second Quickstart (Free Remote MCP or Local Stdio)**: `npx -y mcp-remote https://mcp.apify.com/?actors=flyinghippo/us-compliance-validator-mcp` · Local: `git clone https://github.com/xiaomo945/us-compliance-validator-mcp && node src/main.mjs --mcp-stdio`
 - 🌐 **Free 60s Zero-Upload Browser Tools**: [IFTA Fuel Tax Auditor](https://tryouraitools.com/tools/ifta-fuel-tax-auditor/) · [W-2 EFW2 Payroll Converter](https://tryouraitools.com/tools/w2-efw2-payroll-converter/) · [1099-K Payout Reconciler](https://tryouraitools.com/tools/1099k-payout-reconciler/)
-- 🔌 **Hosted Apify PPE & Offline Pro Upgrades**: [Apify Store (`$0.005–$0.008`/check)](https://apify.com/flyinghippo/us-compliance-validator-mcp) · [BP1 All-Access Suite (`$149` Creem)](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [2027 US Fleet DOT + IFTA Vault (`$79`)](https://9062378722276.gumroad.com/l/2027-us-fleet-dot-ifta-audit-vault) · [2027 US Tax Season W-2 EFW2 + 1099-K Pack (`$79`)](https://9062378722276.gumroad.com/l/2027-us-tax-season-w2-efw2-1099k-pack)
+- 🔌 **Hosted Apify PPE & Offline Pro Upgrades**: [Apify Store (`$0.005–$0.008`/check)](https://apify.com/flyinghippo/us-compliance-validator-mcp) · [US Compliance Audit Workbooks 3-Pack (`$29` Gumroad)](https://9062378722276.gumroad.com/l/2027-us-compliance-audit-workbooks-3pack) · [BP1 All-Access Suite (`$149` Creem)](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [2027 US Fleet DOT + IFTA Vault (`$79`)](https://9062378722276.gumroad.com/l/2027-us-fleet-dot-ifta-audit-vault) · [2027 US Tax Season W-2 EFW2 + 1099-K Pack (`$79`)](https://9062378722276.gumroad.com/l/2027-us-tax-season-w2-efw2-1099k-pack)
 
 ## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
 
@@ -46,8 +46,10 @@ For sensitive employee SSNs, raw medical narratives, or full spreadsheets, run e
 - IFTA 58-Jurisdiction Auditor: https://tryouraitools.com/tools/ifta-fuel-tax-auditor/
 - OSHA 300/ITA PII Scrubber & TRIR Calculator: https://tryouraitools.com/tools/osha-300-ita-scrubber/
 - W-2 to SSA EFW2 512-Byte Local Converter: https://tryouraitools.com/tools/w2-efw2-payroll-converter/
+- IOLTA Three-Way Trust Reconciler: https://tryouraitools.com/tools/iolta-trust-reconciler/
 - All Compliance Guides: https://tryouraitools.com/guides/
-- Offline Excel + Python CLI + Desktop Audit Suites ($49–$149 One-Time): https://tryouraitools.com/kit/
+- US Compliance Audit Workbooks 3-Pack ($29 · 3×80p PDF + 3×EPUB): https://9062378722276.gumroad.com/l/2027-us-compliance-audit-workbooks-3pack
+- Offline Excel + Python CLI + Desktop Audit Suites ($29–$149 One-Time): https://tryouraitools.com/kit/
 
 ## Local Verification
 
