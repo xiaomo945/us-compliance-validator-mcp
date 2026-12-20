@@ -9,7 +9,7 @@
 
 Zero-PII **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for AI agents, fleet compliance workflows, EHS engineers, and payroll software developers.
 
-- ⚡ **3-Second Quickstart (Free Remote MCP or Local Stdio)**: `npx -y mcp-remote https://mcp.apify.com/?actors=flyinghippo/us-compliance-validator-mcp` · Local: `git clone https://github.com/xiaomo945/us-compliance-validator-mcp && node src/main.mjs --mcp-stdio`
+- ⚡ **Quickstart (Hosted Apify MCP or Local Stdio)**: `npx -y mcp-remote https://mcp.apify.com/?actors=flyinghippo/us-compliance-validator-mcp` · Local: `git clone https://github.com/xiaomo945/us-compliance-validator-mcp && node src/main.mjs --mcp-stdio`
 - 🌐 **Free 60s Zero-Upload Browser Tools**: [IFTA Fuel Tax Auditor](https://tryouraitools.com/tools/ifta-fuel-tax-auditor/) · [W-2 EFW2 Payroll Converter](https://tryouraitools.com/tools/w2-efw2-payroll-converter/) · [1099-K Payout Reconciler](https://tryouraitools.com/tools/1099k-payout-reconciler/)
 - 🔌 **Hosted Apify PPE & Offline Pro Upgrades**: [Apify Store (`$0.005–$0.008`/check)](https://apify.com/flyinghippo/us-compliance-validator-mcp) · [US Compliance Audit Workbooks 3-Pack (3 PDFs + 3 EPUBs, `$29` Gumroad)](https://9062378722276.gumroad.com/l/2027-us-compliance-audit-workbooks-3pack) · [2027 US Fleet DOT + IFTA Vault (`$79`)](https://9062378722276.gumroad.com/l/2027-us-fleet-dot-ifta-audit-vault) · [2027 US Tax Season W-2 EFW2 + 1099-K Pack (`$79`)](https://9062378722276.gumroad.com/l/2027-us-tax-season-w2-efw2-1099k-pack)
 
@@ -34,6 +34,8 @@ Zero-PII **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** 
 | `ifta-58-calc` | `$0.005` | 58-jurisdiction (48 US states + 10 Canadian provinces) IFTA diesel tax math, KY/VA surcharges, Oregon MPG denominator preservation, and IFTA Sec. P530 `<4.00 MPG` audit alert |
 | `osha-ita-check` | `$0.005` | 29 CFR 1904 TRIR/DART/LTIR rate math, 180-day `Col. K + Col. L` cap enforcement, 30-column ITA CSV header validation, and Subpart E Appendix A/B filing tier determination |
 | `efw2-layout-lint` | `$0.008` | De-identified SSA EFW2 512-byte fixed-width layout lint (`RA/RE/RW/RO/RS/RT/RU/RV/RF`), ASCII check, and 2026/2027 FICA OASDI ceiling audit |
+
+The hosted Actor bills eligible events according to the [live Apify Store price and your plan](https://apify.com/flyinghippo/us-compliance-validator-mcp). For example, 100 IFTA checks at a $0.005 event rate add $0.50 in check fees. Initialization and any applicable platform usage are separate. Use the local stdio example or the browser sample if you only want to try the workflow without invoking the hosted Actor.
 
 ## Zero-PII & Active SSN Rejection Guard
 
