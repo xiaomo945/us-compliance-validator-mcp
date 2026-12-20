@@ -51,6 +51,14 @@ For sensitive employee SSNs, raw medical narratives, or full spreadsheets, run e
 - US Compliance Audit Workbooks 3-Pack ($29 · 3×80p PDF + 3×EPUB): https://9062378722276.gumroad.com/l/2027-us-compliance-audit-workbooks-3pack
 - Offline Excel + Python CLI + Desktop Audit Suites ($29–$149 One-Time): https://tryouraitools.com/kit/
 
+## Try the IFTA sample in your browser
+
+1. Open the [IFTAWatch browser workspace](https://tryouraitools.com/tools/ifta-fuel-tax-auditor/#workspace).
+2. Select **Load Sample 3-Truck / 6-State Q4 Fleet**. It loads fictional mileage and fuel rows. No carrier data or cloud account is required for this example.
+3. The free preview shows one truck and two jurisdictions. Look for two flags, including a **252-mile odometer gap**. Treat a flag as a prompt to reconcile the underlying trip records. It does not determine an assessment.
+
+The separate **IFTAWatch Pro** license is listed at $69 once for full-fleet review and clean PDF and CSV workpapers. This example uses the browser tool, not the hosted MCP endpoint. Confirm the filing date and applicable rates with your base jurisdiction. See the [IFTA carrier resources](https://www.iftach.org/Carriers/index.php?lang=en).
+
 ## Local Verification
 
 ```bash
