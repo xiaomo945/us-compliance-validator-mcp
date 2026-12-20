@@ -59,6 +59,12 @@ For sensitive employee SSNs, raw medical narratives, or full spreadsheets, run e
 
 The separate **IFTAWatch Pro** license is listed at $69 once for full-fleet review and clean PDF and CSV workpapers. This example uses the browser tool, not the hosted MCP endpoint. Confirm the filing date and applicable rates with your base jurisdiction. See the [IFTA carrier resources](https://www.iftach.org/Carriers/index.php?lang=en).
 
+## Try the trust reconciliation samples
+
+Open the [IOLTA3Way browser workspace](https://tryouraitools.com/tools/iolta-trust-reconciler/#workspace) and select **Load 6-Matter LawPay Mismatch Sample**. In this fictional example, the page reports a **−$145.30** three-way variance and flags a negative matter balance. Then select **Load Clean $0.00 Balanced Sample** to compare. The workspace shows **$0.00** variance when the three sample totals agree.
+
+The free preview checks the full sample's variance and provides a three-matter draft PDF. The separate [IOLTA3Way Pro offer](https://tryouraitools.com/tools/iolta-trust-reconciler/#pro-upgrade) is $89 once for a single firm, with full export options. The sample demonstrates reconciliation mechanics. It does not certify compliance.
+
 ## Local Verification
 
 ```bash
