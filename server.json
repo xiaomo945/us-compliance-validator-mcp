@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.xiaomo945/us-compliance-validator-mcp",
+  "title": "US Compliance Validator MCP",
+  "description": "Zero-PII MCP Server for 58-jurisdiction North America IFTA calculations, US sales tax nexus, and 3-way IOLTA trust reconciliation.",
+  "repository": {
+    "url": "https://github.com/xiaomo945/us-compliance-validator-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "us-compliance-schema-mcp-actor",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
