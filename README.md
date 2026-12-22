@@ -6,6 +6,41 @@
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xiaomo945-us-compliance-validator-mcp-aaa46ec7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xiaomo945-us-compliance-validator-mcp-aaa46ec7)
 
+## Hosted Cloud MCP Gateway (20 Free Daily Calls, Zero Signup)
+
+Run zero-PII 58-jurisdiction **IFTA fuel tax**, **OSHA 29 CFR 1904 ITA**, and **SSA EFW2 512-byte** checks over **Streamable-HTTP** on Cloudflare Workers with zero local setup.
+
+- **Hosted MCP Endpoint**: `https://us-compliance-mcp-gateway.f76560453.workers.dev/mcp` (**20 free daily calls, no API key required**)
+- **Discovery, OpenAPI & Usage Summary**: [`/`](https://us-compliance-mcp-gateway.f76560453.workers.dev/) | [`/openapi.json`](https://us-compliance-mcp-gateway.f76560453.workers.dev/openapi.json) | [`/.well-known/mcp.json`](https://us-compliance-mcp-gateway.f76560453.workers.dev/.well-known/mcp.json)
+
+### 10-Second Zero-Signup Test (`curl`)
+```bash
+curl -sS -X POST "https://us-compliance-mcp-gateway.f76560453.workers.dev/mcp" \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"ifta-58-calc","arguments":{"legs":[{"code":"OR","miles":500,"taxPaidGallons":0},{"code":"KY","miles":500,"taxPaidGallons":100},{"code":"CA","miles":500,"taxPaidGallons":150}]}}}'
+```
+
+### One-Click Cursor / Windsurf / Claude `mcp.json`
+```json
+{
+  "mcpServers": {
+    "us-compliance-validator": {
+      "url": "https://us-compliance-mcp-gateway.f76560453.workers.dev/mcp"
+    }
+  }
+}
+```
+*(Claude Desktop users can connect via `npx -y mcp-remote https://us-compliance-mcp-gateway.f76560453.workers.dev/mcp`.)*
+
+### Free Daily Trial vs Monthly Subscriptions (Cancel Anytime)
+| Plan | Quota | Price | Subscribe |
+|---|---|---|---|
+| **Free Daily Trial** | 20 calls / day (zero signup) | Free | Call `/mcp` without auth |
+| **Pro** | 10,000 calls / mo + Usage Summary API | `$49/mo` | [Subscribe Pro ($49/mo)](https://www.creem.io/product/prod_5q76PjZzgj7HH57uPN5jyT) |
+| **Team** | 50,000 calls / mo + Multi-Entity Pipelines | `$149/mo` | [Subscribe Team ($149/mo)](https://www.creem.io/product/prod_5hjq6tPBO8MR6Eh2EURZkW) |
+| **Enterprise** | 200,000 calls / mo + High-Throughput Pool | `$299/mo` | [Subscribe Enterprise ($299/mo)](https://www.creem.io/product/prod_4pV7N2kcgVRelyZLyluL0P) |
+
+---
 
 Zero-PII **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for AI agents, fleet compliance workflows, EHS engineers, and payroll software developers.
 
