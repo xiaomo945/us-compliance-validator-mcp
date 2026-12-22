@@ -6,6 +6,20 @@
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xiaomo945-us-compliance-validator-mcp-aaa46ec7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xiaomo945-us-compliance-validator-mcp-aaa46ec7)
 
+## 1-Line Zero-Config `npx` CLI Check (Free Local + Pro CI/CD)
+
+Run 58-state IFTA, OSHA 29 CFR 1904 ITA, or SSA EFW2 512-byte checks right in your terminal (zero PII uploaded):
+
+```bash
+npx -y github:xiaomo945/us-compliance-validator-mcp ifta --demo
+```
+
+Unlock CI/CD auto-blocking (`--ci-fail`), SARIF 2.1.0 export (`--sarif`), and full JSON reports with your Creem Pro License Key:
+
+```bash
+npx -y github:xiaomo945/us-compliance-validator-mcp efw2 ./sample-efw2.txt --license-key=$CREEM_LICENSE_KEY --ci-fail --sarif=compliance.sarif.json
+```
+
 ## Hosted Cloud MCP Gateway (20 Free Daily Calls, Zero Signup)
 
 Run zero-PII 58-jurisdiction **IFTA fuel tax**, **OSHA 29 CFR 1904 ITA**, and **SSA EFW2 512-byte** checks over **Streamable-HTTP** on Cloudflare Workers with zero local setup.
