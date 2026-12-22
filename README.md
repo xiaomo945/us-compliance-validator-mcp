@@ -111,3 +111,4 @@ npm test
 ## Free 2027 US Tax & Payroll Compliance Checklist (Gist)
 
 - **Free 1-Page 2027 US Form 1099-NEC & Contractor Misclassification Quick Check (Gist)**: https://gist.github.com/xiaomo945/97d8e7e81bba55b7bd82cef3ef5d9e43
+- **All 10 Free 2027 Compliance & Tax Checklists (Master Index Gist)**: https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5
