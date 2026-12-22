@@ -72,3 +72,7 @@ The free preview checks the full sample's variance and provides a three-matter d
 ```bash
 npm test
 ```
+
+## Free 2027 US Tax & Payroll Compliance Checklist (Gist)
+
+- **Free 1-Page 2027 US Form 1099-NEC & Contractor Misclassification Quick Check (Gist)**: https://gist.github.com/xiaomo945/97d8e7e81bba55b7bd82cef3ef5d9e43
