@@ -45,7 +45,7 @@ curl -sS -X POST "https://us-compliance-mcp-gateway.f76560453.workers.dev/mcp" \
 Zero-PII **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for AI agents, fleet compliance workflows, EHS engineers, and payroll software developers.
 
 - ⚡ **Quickstart (Hosted Apify MCP or Local Stdio)**: `npx -y mcp-remote https://mcp.apify.com/?actors=flyinghippo/us-compliance-validator-mcp` · Local: `git clone https://github.com/xiaomo945/us-compliance-validator-mcp && node src/main.mjs --mcp-stdio`
-- 🌐 **Free 60s Zero-Upload Browser Tools**: [IFTA Fuel Tax Auditor](https://tryouraitools.com/tools/ifta-fuel-tax-auditor/) · [W-2 EFW2 Payroll Converter](https://tryouraitools.com/tools/w2-efw2-payroll-converter/) · [1099-K Payout Reconciler](https://tryouraitools.com/tools/1099k-payout-reconciler/)
+- 🌐 **Free 60s Zero-Upload Browser Tools**: [IFTA Fuel Tax Auditor](https://tryouraitools.com/tools/ifta-fuel-tax-auditor/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp) · [W-2 EFW2 Payroll Converter](https://tryouraitools.com/tools/w2-efw2-payroll-converter/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp) · [1099-K Payout Reconciler](https://tryouraitools.com/tools/1099k-payout-reconciler/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp)
 - 🔌 **Hosted Apify PPE & Offline Pro Upgrades**: [Apify Store (`$0.005–$0.008`/check)](https://apify.com/flyinghippo/us-compliance-validator-mcp) · [US Compliance Audit Workbooks 3-Pack (3 PDFs + 3 EPUBs, `$29` Gumroad)](https://9062378722276.gumroad.com/l/2027-us-compliance-audit-workbooks-3pack) · [2027 US Fleet DOT + IFTA Vault (`$79`)](https://9062378722276.gumroad.com/l/2027-us-fleet-dot-ifta-audit-vault) · [2027 US Tax Season W-2 EFW2 + 1099-K Pack (`$79`)](https://9062378722276.gumroad.com/l/2027-us-tax-season-w2-efw2-1099k-pack)
 
 ## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
@@ -80,17 +80,17 @@ This cloud Actor processes **de-identified structural payloads only**. If `efw2-
 
 For sensitive employee SSNs, raw medical narratives, or full spreadsheets, run everything 100% locally in your browser (zero server upload) or grab an offline desktop kit:
 
-- IFTA 58-Jurisdiction Auditor: https://tryouraitools.com/tools/ifta-fuel-tax-auditor/
-- OSHA 300/ITA PII Scrubber & TRIR Calculator: https://tryouraitools.com/tools/osha-300-ita-scrubber/
-- W-2 to SSA EFW2 512-Byte Local Converter: https://tryouraitools.com/tools/w2-efw2-payroll-converter/
-- IOLTA Three-Way Trust Reconciler: https://tryouraitools.com/tools/iolta-trust-reconciler/
-- All Compliance Guides: https://tryouraitools.com/guides/
+- IFTA 58-Jurisdiction Auditor: https://tryouraitools.com/tools/ifta-fuel-tax-auditor/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp
+- OSHA 300/ITA PII Scrubber & TRIR Calculator: https://tryouraitools.com/tools/osha-300-ita-scrubber/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp
+- W-2 to SSA EFW2 512-Byte Local Converter: https://tryouraitools.com/tools/w2-efw2-payroll-converter/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp
+- IOLTA Three-Way Trust Reconciler: https://tryouraitools.com/tools/iolta-trust-reconciler/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp
+- All Compliance Guides: https://tryouraitools.com/guides/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp
 - US Compliance Audit Workbooks 3-Pack ($29 · 3×80p PDF + 3×EPUB): https://9062378722276.gumroad.com/l/2027-us-compliance-audit-workbooks-3pack
-- Offline Excel + Python CLI + Desktop Audit Suites ($29–$149 One-Time): https://tryouraitools.com/kit/
+- Offline Excel + Python CLI + Desktop Audit Suites ($29–$149 One-Time): https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp
 
 ## Try the IFTA sample in your browser
 
-1. Open the [IFTAWatch browser workspace](https://tryouraitools.com/tools/ifta-fuel-tax-auditor/#workspace).
+1. Open the [IFTAWatch browser workspace](https://tryouraitools.com/tools/ifta-fuel-tax-auditor/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp#workspace).
 2. Select **Load Sample 3-Truck / 6-State Q4 Fleet**. It loads fictional mileage and fuel rows. No carrier data or cloud account is required for this example.
 3. The free preview shows one truck and two jurisdictions. Look for two flags, including a **252-mile odometer gap**. Treat a flag as a prompt to reconcile the underlying trip records. It does not determine an assessment.
 
@@ -98,9 +98,9 @@ The separate **IFTAWatch Pro** license is listed at $69 once for full-fleet revi
 
 ## Try the trust reconciliation samples
 
-Open the [IOLTA3Way browser workspace](https://tryouraitools.com/tools/iolta-trust-reconciler/#workspace) and select **Load 6-Matter LawPay Mismatch Sample**. In this fictional example, the page reports a **−$145.30** three-way variance and flags a negative matter balance. Then select **Load Clean $0.00 Balanced Sample** to compare. The workspace shows **$0.00** variance when the three sample totals agree.
+Open the [IOLTA3Way browser workspace](https://tryouraitools.com/tools/iolta-trust-reconciler/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp#workspace) and select **Load 6-Matter LawPay Mismatch Sample**. In this fictional example, the page reports a **−$145.30** three-way variance and flags a negative matter balance. Then select **Load Clean $0.00 Balanced Sample** to compare. The workspace shows **$0.00** variance when the three sample totals agree.
 
-The free preview checks the full sample's variance and provides a three-matter draft PDF. The separate [IOLTA3Way Pro offer](https://tryouraitools.com/tools/iolta-trust-reconciler/#pro-upgrade) is $89 once for a single firm, with full export options. The sample demonstrates reconciliation mechanics. It does not certify compliance.
+The free preview checks the full sample's variance and provides a three-matter draft PDF. The separate [IOLTA3Way Pro offer](https://tryouraitools.com/tools/iolta-trust-reconciler/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp#pro-upgrade) is $89 once for a single firm, with full export options. The sample demonstrates reconciliation mechanics. It does not certify compliance.
 
 ## Local Verification
 
