@@ -2,7 +2,7 @@
 
 <!-- TOP_CHECKOUT_BAR_V1 -->
 > **Try Live in 3 Seconds (Zero Login Validation API):** `curl -sS https://einvoice-api.tryouraitools.com/health` | [Zero-Upload Compliance Workbench](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme_top&utm_campaign=us-compliance-validator-mcp)
-> **1-Click Pro Upgrades (Instant Creem Checkout):** [**$9 API Starter Pass**](https://www.creem.io/product/prod_2yrRHr0OZdowtBmDmryynL) | [**$9 Starter Pack (DK0)**](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX) | [**$499/yr Agency Pro (All Vaults + Scale API)**](https://www.creem.io/product/prod_2F40OK7wnPEyt60UpleMal)
+> **1-Click Pro Upgrades (Instant Creem Checkout):** [**$9 API Starter Pass**](https://www.creem.io/product/prod_2yrRHr0OZdowtBmDmryynL) | [**$11.40 2027 Q1 OSHA 300A ITA Filing Vault (40% Off Q1OSHA40)**](https://www.creem.io/product/prod_7BuzFF9kWmqePSnuARADhk?discount_code=Q1OSHA40) | [**$9 Starter Pack (DK0)**](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX) | [**$499/yr Agency Pro (All Vaults + Scale API)**](https://www.creem.io/product/prod_2F40OK7wnPEyt60UpleMal)
 <!-- /TOP_CHECKOUT_BAR_V1 -->
 
 
@@ -132,3 +132,7 @@ npm test
 
 - **Free 1-Page 2027 US Form 1099-NEC & Contractor Misclassification Quick Check (Gist)**: https://gist.github.com/xiaomo945/97d8e7e81bba55b7bd82cef3ef5d9e43
 - **All 10 Free 2027 Compliance & Tax Checklists (Master Index Gist)**: https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5
+
+## 2027 Q1 OSHA 300A / ITA Filing Companion (Feb 1 - Mar 2 Deadline)
+- **Free OSHA 300A / ITA Pre-Flight Checklist & CSV Schema Guide (Public Gist)**: https://gist.github.com/xiaomo945/83962bb44aba93e4be8e19e94fa7e5fe
+- **Ready-to-Use OSHA 300A ITA Filing Vault (DP-18, $11.40 with auto-applied `Q1OSHA40`)**: [Instant Creem ZIP Checkout](https://www.creem.io/product/prod_7BuzFF9kWmqePSnuARADhk?discount_code=Q1OSHA40)
