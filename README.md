@@ -1,5 +1,11 @@
 # US Compliance Schema Auditor & MCP Server (`flyinghippo/us-compliance-validator-mcp`)
 
+<!-- TOP_CHECKOUT_BAR_V1 -->
+> **Try Live in 3 Seconds (Zero Login Validation API):** `curl -sS https://einvoice-api.tryouraitools.com/health` | [Zero-Upload Compliance Workbench](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme_top&utm_campaign=us-compliance-validator-mcp)
+> **1-Click Pro Upgrades (Instant Creem Checkout):** [**$9 API Starter Pass**](https://www.creem.io/product/prod_2yrRHr0OZdowtBmDmryynL) | [**$9 Starter Pack (DK0)**](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX) | [**$499/yr Agency Pro (All Vaults + Scale API)**](https://www.creem.io/product/prod_2F40OK7wnPEyt60UpleMal)
+<!-- /TOP_CHECKOUT_BAR_V1 -->
+
+
 [![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/us-compliance-validator-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/us-compliance-validator-mcp)
 
 > 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/us-compliance-validator-mcp](https://glama.ai/mcp/servers/xiaomo945/us-compliance-validator-mcp).
