@@ -1,21 +1,27 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.xiaomo945/us-compliance-validator-mcp",
-  "title": "US Compliance Validator MCP",
-  "description": "Zero-PII MCP Server for 58-jurisdiction North America IFTA calculations, US sales tax nexus, and 3-way IOLTA trust reconciliation.",
+  "title": "US Compliance Validator MCP (IFTA, OSHA ITA, SSA EFW2)",
+  "description": "Zero-PII MCP Server & CLI for 58-jurisdiction North America IFTA diesel fuel tax, OSHA 29 CFR 1904 ITA validation, and SSA EFW2 512-byte W-2 layout linting.",
   "repository": {
     "url": "https://github.com/xiaomo945/us-compliance-validator-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "us-compliance-schema-mcp-actor",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "transport": {
         "type": "stdio"
       }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://us-compliance-mcp-gateway.f76560453.workers.dev/mcp"
     }
   ]
 }

@@ -1,5 +1,6 @@
 {
   "name": "us-compliance-schema-mcp-actor",
+  "mcpName": "io.github.xiaomo945/us-compliance-validator-mcp",
   "version": "1.1.0",
   "description": "Zero-PII Apify Pay-Per-Event (PPE), npx CLI & MCP Server for 58-jurisdiction North America IFTA calculations, OSHA 29 CFR 1904 ITA validation, and SSA EFW2 512-byte layout linting.",
   "type": "module",
@@ -11,6 +12,7 @@
   "files": [
     "bin/",
     "src/",
+    "server.json",
     "README.md",
     "LICENSE"
   ],
