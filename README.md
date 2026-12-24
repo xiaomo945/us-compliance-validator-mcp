@@ -136,3 +136,4 @@ npm test
 ## 2027 Q1 OSHA 300A / ITA Filing Companion (Feb 1 - Mar 2 Deadline)
 - **Free OSHA 300A / ITA Pre-Flight Checklist & CSV Schema Guide (Public Gist)**: https://gist.github.com/xiaomo945/83962bb44aba93e4be8e19e94fa7e5fe
 - **Ready-to-Use OSHA 300A ITA Filing Vault (DP-18, $11.40 with auto-applied `Q1OSHA40`)**: [Instant Creem ZIP Checkout](https://www.creem.io/product/prod_7BuzFF9kWmqePSnuARADhk?discount_code=Q1OSHA40)
+- **2027 Q1 US Employer Deadlines Master Pack (OSHA 300A + 1099-NEC + CA CPPA ADMT, DK18 $39)**: [Free Q1 Deadlines Gist](https://gist.github.com/xiaomo945/ebb8de0571b679afe4f99e486984a217)
