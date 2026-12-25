@@ -1,5 +1,7 @@
 # US Compliance Schema Auditor & MCP Server (`flyinghippo/us-compliance-validator-mcp`)
 
+> **Free Sample ($0+ PWYW) + $9 1-Click Starter Pack**: Grab the free [$0+ Freelance Billing & Scope Shield Notion OS (Gumroad)](https://9062378722276.gumroad.com/l/2027-freelance-billing-scope-shield-notion-os?utm_source=github_readme) or unlock the full [$9 Founder Quick-Start Compliance Starter Pack (Creem)](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX?utm_source=github_readme).
+
 > **Dec 31 Year-End US 1099-NEC & W-2/941 Fast Lane**: Run the free zero-upload [US 1099-NEC Tax Estimator](https://tryouraitools.com/tools/us-1099-nec-tax-estimator/?utm_source=github&utm_medium=readme&utm_campaign=exp1) | Unlock Pro Export ($19): [Creem Direct Checkout](https://www.creem.io/product/prod_6DQhSM2BKHFSp43vjitQbv) | W-2/941 Filing Kit ($11.40 w/ code `Q1W240`): [Creem Checkout](https://www.creem.io/product/prod_73UgrlSAeg1Rd72nKu7tyG?discount_code=Q1W240)
 
 <!-- TOP_CHECKOUT_BAR_V1 -->
