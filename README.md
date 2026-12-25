@@ -1,5 +1,7 @@
 # US Compliance Schema Auditor & MCP Server (`flyinghippo/us-compliance-validator-mcp`)
 
+> **Dec 31 Year-End US 1099-NEC & W-2/941 Fast Lane**: Run the free zero-upload [US 1099-NEC Tax Estimator](https://tryouraitools.com/tools/us-1099-nec-tax-estimator/?utm_source=github&utm_medium=readme&utm_campaign=exp1) | Unlock Pro Export ($19): [Creem Direct Checkout](https://www.creem.io/product/prod_6DQhSM2BKHFSp43vjitQbv) | W-2/941 Filing Kit ($11.40 w/ code `Q1W240`): [Creem Checkout](https://www.creem.io/product/prod_73UgrlSAeg1Rd72nKu7tyG?discount_code=Q1W240)
+
 <!-- TOP_CHECKOUT_BAR_V1 -->
 > **Try Live in 3 Seconds (Zero Login Validation API):** `curl -sS https://einvoice-api.tryouraitools.com/health` | [Zero-Upload Compliance Workbench](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme_top&utm_campaign=us-compliance-validator-mcp)
 > **1-Click Pro Upgrades (Instant Creem Checkout):** [**$9 API Starter Pass**](https://www.creem.io/product/prod_2yrRHr0OZdowtBmDmryynL) | [**$11.40 2027 Q1 OSHA 300A ITA Filing Vault (40% Off Q1OSHA40)**](https://www.creem.io/product/prod_7BuzFF9kWmqePSnuARADhk?discount_code=Q1OSHA40) | [**$9 Starter Pack (DK0)**](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX) | [**$499/yr Agency Pro (All Vaults + Scale API)**](https://www.creem.io/product/prod_2F40OK7wnPEyt60UpleMal)
