@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 US Q1 Compliance Preflight: W-9 TIN Format Checker, 1099-NEC, OSHA 300A &amp; WH-347</title>
+<meta name="description" content="Interactive local W-9 EIN/SSN syntax checker and 2027 US Q1 compliance reference for IRS 1099-NEC, OSHA 300A ITA, and WH-347 certified payroll.">
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:2rem auto;padding:0 1.25rem;line-height:1.65;color:#111}input{padding:.5rem;width:260px;border:1px solid #ccc;border-radius:6px}button{background:#0b57d0;color:#fff;border:0;padding:.55rem 1rem;border-radius:6px;cursor:pointer}.box{background:#f5f7fb;padding:1rem;border-radius:8px;margin:1rem 0}a{color:#0b57d0}</style>
+</head>
+<body>
+<h1>2027 US Q1 Compliance Preflight: W-9 TIN Checker, 1099-NEC &amp; OSHA 300A</h1>
+<p>Interactive documentation companion for <code>xiaomo945/us-compliance-validator-mcp</code> (MIT). Validate basic EIN/SSN structural syntax locally in your browser without uploading sensitive taxpayer records.</p>
+<div class="box">
+  <label for="tin"><strong>Local TIN Syntax Check (EIN XX-XXXXXXX or SSN XXX-XX-XXXX):</strong></label><br><br>
+  <input id="tin" placeholder="12-3456789" value="12-3456789">
+  <button id="chk">Check Format</button>
+  <p id="res">Enter a sample EIN or SSN format to check structural rules locally.</p>
+</div>
+<h2>Key 2027 Q1 US Employer &amp; Contractor Filing Deadlines</h2>
+<ul>
+  <li><strong>Jan 31</strong>: Form 1099-NEC &amp; W-2 recipient copies and e-filing. Run zero-upload calculations with <a href="https://tryouraitools.com/tools/us-1099-nec-tax-estimator/">TryOurAITools US 1099-NEC Tax Estimator</a> and prevent 24% backup withholding using our <a href="https://tryouraitools.com/guides/vendor-1099/irs-b-notice-tin-matching-24-percent-backup-withholding-w9/">IRS B-Notice TIN Matching &amp; W-9 Guide</a>.</li>
+  <li><strong>Feb 1 / Mar 2</strong>: OSHA Form 300A workplace posting and ITA CSV submission. Clean PII and validate columns locally using <a href="https://tryouraitools.com/tools/osha-300-ita-scrubber/">TryOurAITools OSHA 300/300A ITA CSV Scrubber</a>.</li>
+  <li><strong>Davis-Bacon Prevailing Wage</strong>: Generate clean certified payroll worksheets locally via <a href="https://tryouraitools.com/tools/wh347-certified-payroll/">TryOurAITools WH-347 Certified Payroll Builder</a> or explore all compliance kits at <a href="https://tryouraitools.com/kit/">TryOurAITools Kits</a>.</li>
+</ul>
+<script>
+document.getElementById('chk').onclick=function(){
+  var v=(document.getElementById('tin').value||'').trim();
+  var r=document.getElementById('res');
+  if(/^\d{2}-\d{7}$/.test(v)){
+    var p=v.slice(0,2);
+    var bad=['00','07','08','09','17','18','19','28','29','49','69','70','78','79','89'];
+    r.textContent=bad.indexOf(p)>=0?'Invalid IRS EIN prefix ('+p+'). Verify Form W-9 before filing.':'Valid structural EIN format (prefix '+p+').';
+  }else if(/^\d{3}-\d{2}-\d{4}$/.test(v)){
+    var a=v.slice(0,3);
+    r.textContent=(a==='000'||a==='666'||Number(a)>=900)?'Invalid SSN area number ('+a+').':'Valid structural SSN format (verify legal name match against W-9).';
+  }else{
+    r.textContent='Format mismatch: expected EIN (XX-XXXXXXX) or SSN (XXX-XX-XXXX).';
+  }
+};
+</script>
+</body>
+</html>
