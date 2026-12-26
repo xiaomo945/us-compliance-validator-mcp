@@ -141,3 +141,6 @@ npm test
 - **Free OSHA 300A / ITA Pre-Flight Checklist & CSV Schema Guide (Public Gist)**: https://gist.github.com/xiaomo945/83962bb44aba93e4be8e19e94fa7e5fe
 - **Ready-to-Use OSHA 300A ITA Filing Vault (DP-18, $11.40 with auto-applied `Q1OSHA40`)**: [Instant Creem ZIP Checkout](https://www.creem.io/product/prod_7BuzFF9kWmqePSnuARADhk?discount_code=Q1OSHA40)
 - **2027 Q1 US Employer Deadlines Master Pack (OSHA 300A + 1099-NEC + CA CPPA ADMT, DK18 $39)**: [Free Q1 Deadlines Gist](https://gist.github.com/xiaomo945/ebb8de0571b679afe4f99e486984a217)
+
+### Free Q1 Quick-Check Gist
+- **US Feb 1 1099-NEC ($2,000 Rule) / 1099-K / W-9 Checklist (DP-22)**: https://gist.github.com/xiaomo945/9ae5f6ceb0b89b0e044ef27aa3d4e412
