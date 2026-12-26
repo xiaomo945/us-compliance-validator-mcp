@@ -34,12 +34,12 @@ npx -y github:xiaomo945/us-compliance-validator-mcp efw2 ./sample-efw2.txt --lic
 
 Run zero-PII 58-jurisdiction **IFTA fuel tax**, **OSHA 29 CFR 1904 ITA**, and **SSA EFW2 512-byte** checks over **Streamable-HTTP** on Cloudflare Workers with zero local setup.
 
-- **Hosted MCP Endpoint**: `https://us-compliance-mcp-gateway.f76560453.workers.dev/mcp` (**20 free daily calls, no API key required**)
-- **Discovery, OpenAPI & Usage Summary**: [`/`](https://us-compliance-mcp-gateway.f76560453.workers.dev/) | [`/openapi.json`](https://us-compliance-mcp-gateway.f76560453.workers.dev/openapi.json) | [`/.well-known/mcp.json`](https://us-compliance-mcp-gateway.f76560453.workers.dev/.well-known/mcp.json)
+- **Hosted MCP Endpoint**: `https://us-compliance-api.tryouraitools.com/mcp` (**20 free daily calls, no API key required**)
+- **Discovery, OpenAPI & Usage Summary**: [`/`](https://us-compliance-api.tryouraitools.com/) | [`/openapi.json`](https://us-compliance-api.tryouraitools.com/openapi.json) | [`/.well-known/mcp.json`](https://us-compliance-api.tryouraitools.com/.well-known/mcp.json)
 
 ### 10-Second Zero-Signup Test (`curl`)
 ```bash
-curl -sS -X POST "https://us-compliance-mcp-gateway.f76560453.workers.dev/mcp" \
+curl -sS -X POST "https://us-compliance-api.tryouraitools.com/mcp" \
   -H "Content-Type: application/json" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"ifta-58-calc","arguments":{"legs":[{"code":"OR","miles":500,"taxPaidGallons":0},{"code":"KY","miles":500,"taxPaidGallons":100},{"code":"CA","miles":500,"taxPaidGallons":150}]}}}'
 ```
@@ -49,12 +49,12 @@ curl -sS -X POST "https://us-compliance-mcp-gateway.f76560453.workers.dev/mcp" \
 {
   "mcpServers": {
     "us-compliance-validator": {
-      "url": "https://us-compliance-mcp-gateway.f76560453.workers.dev/mcp"
+      "url": "https://us-compliance-api.tryouraitools.com/mcp"
     }
   }
 }
 ```
-*(Claude Desktop users can connect via `npx -y mcp-remote https://us-compliance-mcp-gateway.f76560453.workers.dev/mcp`.)*
+*(Claude Desktop users can connect via `npx -y mcp-remote https://us-compliance-api.tryouraitools.com/mcp`.)*
 
 ### Free Daily Trial vs Monthly Subscriptions (Cancel Anytime)
 | Plan | Quota | Price | Subscribe |

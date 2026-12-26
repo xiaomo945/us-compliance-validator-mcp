@@ -21,7 +21,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://us-compliance-mcp-gateway.f76560453.workers.dev/mcp"
+      "url": "https://us-compliance-api.tryouraitools.com/mcp"
     }
   ]
 }

@@ -14,7 +14,7 @@ import { computeIfta58Audit } from '../src/ifta58Calc.mjs';
 import { checkOshaItaAudit } from '../src/oshaItaCheck.mjs';
 
 export const GATEWAY_VERIFY_URL =
-  'https://us-compliance-mcp-gateway.f76560453.workers.dev/mcp';
+  'https://us-compliance-api.tryouraitools.com/mcp';
 export const PRO_CHECKOUT_URL =
   'https://www.creem.io/product/prod_5q76PjZzgj7HH57uPN5jyT';
 
