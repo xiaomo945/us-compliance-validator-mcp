@@ -144,3 +144,5 @@ npm test
 
 ### Free Q1 Quick-Check Gist
 - **US Feb 1 1099-NEC ($2,000 Rule) / 1099-K / W-9 Checklist (DP-22)**: https://gist.github.com/xiaomo945/9ae5f6ceb0b89b0e044ef27aa3d4e412
+
+- **2027 Nacha ACH & EU NIS2 Art.23 Free Checklists + Top 18 PDF Bundle**: [Nacha 2027 ACH Rules (DP-31)](https://gist.github.com/xiaomo945/388d4b1778af6802c9f80304527c4bb8) · [EU NIS2 Art.23 Incident Reporting (DP-30)](https://gist.github.com/xiaomo945/86aa70a8027b506e3068d638aaa0ecfd) · [Download Top 18 Free PDF Bundle ZIP](https://github.com/xiaomo945/us-compliance-validator-mcp/releases/download/v2027.1-free-compliance-bundle/Top18-Free-2027-Compliance-CheatSheets-PDF-Bundle.zip) · [All 28 Free Checklists](https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5)
