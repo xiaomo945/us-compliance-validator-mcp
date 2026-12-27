@@ -1,14 +1,18 @@
-# US Compliance Schema Auditor & MCP Server (`flyinghippo/us-compliance-validator-mcp`)
+# US compliance checks for IFTA, OSHA and W-2 files
 
-> **Free Sample ($0+ PWYW) + $9 1-Click Starter Pack**: Grab the free [$0+ Freelance Billing & Scope Shield Notion OS (Gumroad)](https://9062378722276.gumroad.com/l/2027-freelance-billing-scope-shield-notion-os?utm_source=github_readme) or unlock the full [$9 Founder Quick-Start Compliance Starter Pack (Creem)](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX?utm_source=github_readme).
+## Try a fleet calculation locally
 
-> **Dec 31 Year-End US 1099-NEC & W-2/941 Fast Lane**: Run the free zero-upload [US 1099-NEC Tax Estimator](https://tryouraitools.com/tools/us-1099-nec-tax-estimator/?utm_source=github&utm_medium=readme&utm_campaign=exp1) | Unlock Pro Export ($19): [Creem Direct Checkout](https://www.creem.io/product/prod_6DQhSM2BKHFSp43vjitQbv) | W-2/941 Filing Kit ($11.40 w/ code `Q1W240`): [Creem Checkout](https://www.creem.io/product/prod_73UgrlSAeg1Rd72nKu7tyG?discount_code=Q1W240)
+With Node.js installed, run this from a checkout of this repository. The built-in sample needs no account, real records or paid key.
 
-<!-- TOP_CHECKOUT_BAR_V1 -->
-> **Try Live in 3 Seconds (Zero Login Validation API):** `curl -sS https://einvoice-api.tryouraitools.com/health` | [Zero-Upload Compliance Workbench](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme_top&utm_campaign=us-compliance-validator-mcp)
-> **1-Click Pro Upgrades (Instant Creem Checkout):** [**$9 API Starter Pass**](https://www.creem.io/product/prod_2yrRHr0OZdowtBmDmryynL) | [**$11.40 2027 Q1 OSHA 300A ITA Filing Vault (40% Off Q1OSHA40)**](https://www.creem.io/product/prod_7BuzFF9kWmqePSnuARADhk?discount_code=Q1OSHA40) | [**$9 Starter Pack (DK0)**](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX) | [**$499/yr Agency Pro (All Vaults + Scale API)**](https://www.creem.io/product/prod_2F40OK7wnPEyt60UpleMal)
-<!-- /TOP_CHECKOUT_BAR_V1 -->
+```bash
+node bin/cli.mjs ifta --demo
+```
 
+Look for **PASS [FREE]** and **OR_DENOMINATOR_PRESERVED**. The demo counts 500 Oregon miles in the 1,500-mile total. Divide by 250 gallons and you get **6 MPG**. Leaving those miles out would give 4 MPG and change the allocation.
+
+- **Trying a single file?** Start with the free local CLI below. A passing sample only checks the example.
+- **Building a pipeline?** Review [hosted plans](#hosted-access) for recurring checks. Apify events are billed separately.
+- **Testing a remote integration?** Send synthetic inputs only. Hosted tools receive your payload. Keep payroll records, employee identifiers and medical details off remote services.
 
 [![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/us-compliance-validator-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/us-compliance-validator-mcp)
 
@@ -18,7 +22,7 @@
 
 ## 1-Line Zero-Config `npx` CLI Check (Free Local + Pro CI/CD)
 
-Run 58-state IFTA, OSHA 29 CFR 1904 ITA, or SSA EFW2 512-byte checks right in your terminal (zero PII uploaded):
+Run 58-jurisdiction IFTA, OSHA 29 CFR 1904 ITA, or SSA EFW2 512-byte checks right in your terminal:
 
 ```bash
 npx -y github:xiaomo945/us-compliance-validator-mcp ifta --demo
@@ -30,14 +34,14 @@ Unlock CI/CD auto-blocking (`--ci-fail`), SARIF 2.1.0 export (`--sarif`), and fu
 npx -y github:xiaomo945/us-compliance-validator-mcp efw2 ./sample-efw2.txt --license-key=$CREEM_LICENSE_KEY --ci-fail --sarif=compliance.sarif.json
 ```
 
-## Hosted Cloud MCP Gateway (20 Free Daily Calls, Zero Signup)
+## Hosted Cloud MCP Gateway
 
-Run zero-PII 58-jurisdiction **IFTA fuel tax**, **OSHA 29 CFR 1904 ITA**, and **SSA EFW2 512-byte** checks over **Streamable-HTTP** on Cloudflare Workers with zero local setup.
+Run 58-jurisdiction **IFTA fuel tax**, **OSHA 29 CFR 1904 ITA**, and **SSA EFW2 512-byte** checks over **Streamable-HTTP** on Cloudflare Workers with zero local setup.
 
-- **Hosted MCP Endpoint**: `https://us-compliance-api.tryouraitools.com/mcp` (**20 free daily calls, no API key required**)
+- **Hosted MCP Endpoint**: `https://us-compliance-api.tryouraitools.com/mcp`
 - **Discovery, OpenAPI & Usage Summary**: [`/`](https://us-compliance-api.tryouraitools.com/) | [`/openapi.json`](https://us-compliance-api.tryouraitools.com/openapi.json) | [`/.well-known/mcp.json`](https://us-compliance-api.tryouraitools.com/.well-known/mcp.json)
 
-### 10-Second Zero-Signup Test (`curl`)
+### Synthetic hosted example (`curl`)
 ```bash
 curl -sS -X POST "https://us-compliance-api.tryouraitools.com/mcp" \
   -H "Content-Type: application/json" \
@@ -56,17 +60,19 @@ curl -sS -X POST "https://us-compliance-api.tryouraitools.com/mcp" \
 ```
 *(Claude Desktop users can connect via `npx -y mcp-remote https://us-compliance-api.tryouraitools.com/mcp`.)*
 
-### Free Daily Trial vs Monthly Subscriptions (Cancel Anytime)
+### Hosted access
+
+Check the current quota and billing interval before integrating. If the gateway is unavailable, the local demo above still works.
 | Plan | Quota | Price | Subscribe |
 |---|---|---|---|
-| **Free Daily Trial** | 20 calls / day (zero signup) | Free | Call `/mcp` without auth |
+| **Free Daily Trial** | Daily limit applies | Free | Call `/mcp` without auth |
 | **Pro** | 10,000 calls / mo + Usage Summary API | `$49/mo` | [Subscribe Pro ($49/mo)](https://www.creem.io/product/prod_5q76PjZzgj7HH57uPN5jyT) |
 | **Team** | 50,000 calls / mo + Multi-Entity Pipelines | `$149/mo` | [Subscribe Team ($149/mo)](https://www.creem.io/product/prod_5hjq6tPBO8MR6Eh2EURZkW) |
 | **Enterprise** | 200,000 calls / mo + High-Throughput Pool | `$299/mo` | [Subscribe Enterprise ($299/mo)](https://www.creem.io/product/prod_4pV7N2kcgVRelyZLyluL0P) |
 
 ---
 
-Zero-PII **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for AI agents, fleet compliance workflows, EHS engineers, and payroll software developers.
+**Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for AI agents, fleet compliance workflows, EHS engineers, and payroll software developers.
 
 - ⚡ **Quickstart (Hosted Apify MCP or Local Stdio)**: `npx -y mcp-remote https://mcp.apify.com/?actors=flyinghippo/us-compliance-validator-mcp` · Local: `git clone https://github.com/xiaomo945/us-compliance-validator-mcp && node src/main.mjs --mcp-stdio`
 - 🌐 **Free 60s Zero-Upload Browser Tools**: [IFTA Fuel Tax Auditor](https://tryouraitools.com/tools/ifta-fuel-tax-auditor/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp) · [W-2 EFW2 Payroll Converter](https://tryouraitools.com/tools/w2-efw2-payroll-converter/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp) · [1099-K Payout Reconciler](https://tryouraitools.com/tools/1099k-payout-reconciler/?utm_source=github&utm_medium=readme&utm_campaign=us_compliance_validator_mcp)
@@ -96,9 +102,21 @@ Zero-PII **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** 
 
 The hosted Actor bills eligible events according to the [live Apify Store price and your plan](https://apify.com/flyinghippo/us-compliance-validator-mcp). For example, 100 IFTA checks at a $0.005 event rate add $0.50 in check fees. Initialization and any applicable platform usage are separate. Use the local stdio example or the browser sample if you only want to try the workflow without invoking the hosted Actor.
 
-## Zero-PII & Active SSN Rejection Guard
+## Limits of the SSN check
 
-This cloud Actor processes **de-identified structural payloads only**. If `efw2-layout-lint` detects any suspected real 9-digit Social Security Number (outside standard placeholder patterns such as `000000000` or `666xxxxxx`), the endpoint actively returns `REJECTED_PII_DETECTED` and directs users to run payroll conversion locally in the browser.
+Use synthetic data only. A server-side check happens after submission and cannot prevent transmission. If `efw2-layout-lint` detects any suspected real 9-digit Social Security Number (outside standard placeholder patterns such as `000000000` or `666xxxxxx`), the endpoint actively returns `REJECTED_PII_DETECTED` and directs users to run payroll conversion locally in the browser.
+
+## Related downloads and separate offers
+
+> **Free Sample ($0+ PWYW) + $9 1-Click Starter Pack**: Grab the free [$0+ Freelance Billing & Scope Shield Notion OS (Gumroad)](https://9062378722276.gumroad.com/l/2027-freelance-billing-scope-shield-notion-os?utm_source=github_readme) or unlock the full [$9 Founder Quick-Start Compliance Starter Pack (Creem)](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX?utm_source=github_readme).
+
+> **Year-End US 1099-NEC & W-2/941 Fast Lane**: Run the free zero-upload [US 1099-NEC Tax Estimator](https://tryouraitools.com/tools/us-1099-nec-tax-estimator/?utm_source=github&utm_medium=readme&utm_campaign=exp1) | Unlock Pro Export ($19): [Creem Direct Checkout](https://www.creem.io/product/prod_6DQhSM2BKHFSp43vjitQbv) | W-2/941 Filing Kit ($11.40 w/ code `Q1W240`): [Creem Checkout](https://www.creem.io/product/prod_73UgrlSAeg1Rd72nKu7tyG?discount_code=Q1W240)
+
+<!-- TOP_CHECKOUT_BAR_V1 -->
+> **Local demo from the repository folder:** `node bin/cli.mjs ifta --demo` | [Zero-Upload Compliance Workbench](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme_top&utm_campaign=us-compliance-validator-mcp)
+> **Other products (check coverage separately):** [**$9 API Starter Pass**](https://www.creem.io/product/prod_2yrRHr0OZdowtBmDmryynL) | [**$11.40 2027 Q1 OSHA 300A ITA Filing Vault (40% Off Q1OSHA40)**](https://www.creem.io/product/prod_7BuzFF9kWmqePSnuARADhk?discount_code=Q1OSHA40) | [**$9 Starter Pack (DK0)**](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX) | [**Agency Pro (check plan and billing interval)**](https://www.creem.io/product/prod_2F40OK7wnPEyt60UpleMal)
+<!-- /TOP_CHECKOUT_BAR_V1 -->
+
 
 ## Free Browser-Local Companion Tools & Offline Enterprise Kits
 
