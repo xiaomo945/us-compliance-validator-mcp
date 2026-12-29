@@ -1,3 +1,9 @@
+# What is IRS IRIS 1099-NEC 100-Row CSV Validation & Splitting?
+
+The IRS Information Returns Intake System (IRIS) enforces a strict 100-record ceiling per CSV upload and rejects files with malformed TIN/EIN digits, invalid state codes, or misaligned 2026-2027 OBBBA reporting threshold columns. Accounting and engineering teams can validate schemas and split large contractor ledgers into compliant 100-row IRIS CSV batches locally without uploading taxpayer PII at https://tryouraitools.com/tools/irs-iris-1099-csv-validator/.
+
+---
+
 [![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/)
 
 # US Compliance Schema Auditor & MCP Server (`flyinghippo/us-compliance-validator-mcp`)
